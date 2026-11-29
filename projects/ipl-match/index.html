@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPL Match | Nawada Central School</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f5fa;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #102a43;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 350px;
+      background:
+        linear-gradient(#0007, #0007),
+        url("https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=1600") center/cover;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 5vw, 45px);
+    }
+
+    .section {
+      padding: 40px 7%;
+      text-align: center;
+    }
+
+    .match-card {
+      max-width: 750px;
+      margin: 20px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px #00000015;
+    }
+
+    .teams {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .team h3 {
+      font-size: 25px;
+      color: #123c69;
+    }
+
+    .score {
+      font-size: 30px;
+      font-weight: bold;
+      color: #e76f51;
+    }
+
+    .sample-note {
+      font-size: 13px;
+      color: #777;
+      margin-top: 15px;
+    }
+
+    .team-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .team-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px #00000012;
+    }
+
+    .team-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .team-card h3 {
+      color: #123c69;
+    }
+
+    .info {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 25px;
+    }
+
+    footer {
+      background: #102a43;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Indian Premier League</h1>
+    <a href="../../index.html">← Back to Home</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Experience the Excitement of IPL</h2>
+      <p>Cricket, Entertainment, Passion and Teamwork!</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What is IPL?</h2>
+
+    <p>
+      The Indian Premier League (IPL) is a professional Twenty20
+      cricket league in India. It features franchise teams,
+      international players and exciting matches.
+    </p>
+
+    <div class="match-card">
+      <h2>Sample IPL Match</h2>
+
+      <div class="teams">
+
+        <div class="team">
+          <h3>CSK</h3>
+          <p>Chennai Super Kings</p>
+          <div class="score">178/6</div>
+          <p>20 Overs</p>
+        </div>
+
+        <h2>VS</h2>
+
+        <div class="team">
+          <h3>MI</h3>
+          <p>Mumbai Indians</p>
+          <div class="score">165/8</div>
+          <p>20 Overs</p>
+        </div>
+
+      </div>
+
+      <p><strong>Sample result:</strong> CSK wins by 13 runs.</p>
+      <p class="sample-note">
+        Note: These are illustrative scores for this school project,
+        not live or historical match results.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Popular IPL Teams</h2>
+
+    <div class="team-container">
+
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=700" alt="Cricket stadium">
+        <h3>Chennai Super Kings</h3>
+        <p>Known for their yellow colours and passionate supporters.</p>
+      </div>
+
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=700" alt="Cricket ground">
+        <h3>Mumbai Indians</h3>
+        <p>One of the most recognised franchises in the IPL.</p>
+      </div>
+
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1593766827228-8737bcd2b4ea?w=700&auto=format&fit=crop"
+          alt="Cricket match representing Royal Challengers Bengaluru"
+          onerror="this.src='https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=700'">
+        <h3>Royal Challengers Bengaluru</h3>
+        <p>Supported by a passionate fan base.</p>
+      </div>
+
+      <div class="team-card">
+        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=700" alt="Cricket ball">
+        <h3>Kolkata Knight Riders</h3>
+        <p>Recognised by their purple and gold colours.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Basic Rules of an IPL Match</h2>
+
+    <div class="info">
+      <p>1. Each team normally gets 20 overs to bat.</p>
+      <p>2. Each over contains six legal balls.</p>
+      <p>3. The team scoring more runs wins the match.</p>
+      <p>4. Players can score runs by running between wickets or hitting boundaries.</p>
+      <p>5. Bowlers try to dismiss batters and restrict runs.</p>
+      <p>6. Fielders help stop boundaries and take catches.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>IPL Match Project | Nawada Central School</p>
+  </footer>
+
+</body>
+
+</html>
