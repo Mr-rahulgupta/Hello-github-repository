@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamental Rights of India</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6fc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #123c69;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .rights-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            padding: 20px 7%;
+        }
+
+        .right-card {
+            background: white;
+            border: 2px solid transparent;
+            border-radius: 10px;
+            padding: 25px 15px;
+            cursor: pointer;
+            box-shadow: 0 3px 12px #00000012;
+            font-size: 17px;
+            font-weight: bold;
+            color: #123c69;
+        }
+
+        .right-card:hover,
+        .right-card.active {
+            border-color: #f4a261;
+            background: #fff7eb;
+        }
+
+        .details {
+            background: white;
+            margin: 20px 7% 40px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000012;
+            min-height: 200px;
+        }
+
+        .details h2 {
+            color: #123c69;
+        }
+
+        footer {
+            background: #123c69;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media(max-width: 600px) {
+            .details { margin: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Fundamental Rights of India</h1>
+    <a href="../../index.html">← Back to Home</a>
+</header>
+
+<section class="intro">
+    <h2>Our Fundamental Rights</h2>
+    <p>
+        Fundamental Rights are basic rights guaranteed by the
+        Constitution of India. They protect individual freedom,
+        equality and dignity.
+    </p>
+    <p><strong>Click on any card below to learn more.</strong></p>
+</section>
+
+<section class="rights-container">
+
+    <button class="right-card active" onclick="showRight(0, this)">
+        1. Right to Equality
+    </button>
+
+    <button class="right-card" onclick="showRight(1, this)">
+        2. Right to Freedom
+    </button>
+
+    <button class="right-card" onclick="showRight(2, this)">
+        3. Right Against Exploitation
+    </button>
+
+    <button class="right-card" onclick="showRight(3, this)">
+        4. Right to Freedom of Religion
+    </button>
+
+    <button class="right-card" onclick="showRight(4, this)">
+        5. Cultural and Educational Rights
+    </button>
+
+    <button class="right-card" onclick="showRight(5, this)">
+        6. Right to Constitutional Remedies
+    </button>
+
+</section>
+
+<section class="details" id="details">
+    <h2>Right to Equality</h2>
+    <p><strong>Articles 14–18</strong></p>
+    <p>
+        The Right to Equality ensures that every person is equal
+        before the law. It prohibits discrimination on grounds
+        such as religion, race, caste, sex or place of birth.
+    </p>
+    <p><strong>Example:</strong> Every citizen should receive equal treatment under the law.</p>
+</section>
+
+<footer>
+    <p>Fundamental Rights Project | Nawada Central School</p>
+</footer>
+
+<script>
+    const rights = [
+        {
+            title: "Right to Equality",
+            articles: "Articles 14–18",
+            description: "The Right to Equality ensures equality before the law and equal protection of the laws. It prohibits discrimination on specified grounds, provides equality of opportunity in public employment, abolishes untouchability and abolishes titles except military and academic distinctions.",
+            example: "All citizens should be treated equally under the law."
+        },
+        {
+            title: "Right to Freedom",
+            articles: "Articles 19–22 and Article 21A",
+            description: "This group includes freedoms of speech and expression, peaceful assembly, association, movement, residence and profession, subject to constitutional restrictions. It also protects life and personal liberty, provides safeguards in criminal cases and against certain forms of detention, and guarantees free and compulsory education for children aged 6 to 14 under Article 21A.",
+            example: "A citizen can express opinions peacefully, subject to reasonable restrictions."
+        },
+        {
+            title: "Right Against Exploitation",
+            articles: "Articles 23–24",
+            description: "This right prohibits human trafficking, forced labour and certain forms of child labour. Article 24 prohibits employment of children below 14 years in factories, mines and other hazardous employment.",
+            example: "Children must be protected from hazardous work."
+        },
+        {
+            title: "Right to Freedom of Religion",
+            articles: "Articles 25–28",
+            description: "Every person has freedom of conscience and the right to profess, practise and propagate religion, subject to public order, morality, health and other constitutional provisions. These articles also address religious institutions and religious instruction in certain educational institutions.",
+            example: "People can follow and practise their religion peacefully."
+        },
+        {
+            title: "Cultural and Educational Rights",
+            articles: "Articles 29–30",
+            description: "These rights protect the language, script and culture of sections of citizens. Religious and linguistic minorities have the right to establish and administer educational institutions of their choice, subject to applicable constitutional provisions.",
+            example: "A linguistic minority can preserve its language and culture."
+        },
+        {
+            title: "Right to Constitutional Remedies",
+            articles: "Article 32",
+            description: "This right allows people to approach the Supreme Court to enforce their Fundamental Rights. The Court can issue constitutional writs such as Habeas Corpus, Mandamus, Prohibition, Certiorari and Quo Warranto.",
+            example: "A person can approach the Supreme Court if a Fundamental Right is violated."
+        }
+    ];
+
+    function showRight(index, button) {
+        const right = rights[index];
+
+        document.getElementById("details").innerHTML = `
+            <h2>${right.title}</h2>
+            <p><strong>${right.articles}</strong></p>
+            <p>${right.description}</p>
+            <p><strong>Example:</strong> ${right.example}</p>
+        `;
+
+        document.querySelectorAll(".right-card").forEach(card => {
+            card.classList.remove("active");
+        });
+
+        button.classList.add("active");
+    }
+</script>
+
+</body>
+</html>
